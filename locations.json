@@ -830,14 +830,176 @@
     "lng":   -7.251905003222444,
     "link": "/intermarche-guarda",
     "country": "Portugal"
-  },  {
-    "shop": "Intermarché",
-    "name": "Intermarché Taveiro",
-    "address": "Mondego Retail Park, Rua da Ribeira das Eiras, 3045-504 Taveiro, Portugal",
-    "city": "Coimbra",
-    "lat": 40.19236558035361,
-    "lng":   -8.509372189739993,
-    "link": "/intermarche-taveiro",
-    "country": "Portugal"
-  }
+    },  {
+      "shop": "Intermarché",
+      "name": "Intermarché Taveiro",
+      "address": "Mondego Retail Park, Rua da Ribeira das Eiras, 3045-504 Taveiro, Portugal",
+      "city": "Coimbra",
+      "lat": 40.19236558035361,
+      "lng":   -8.509372189739993,
+      "link": "/intermarche-taveiro",
+      "country": "Portugal"
+    },{
+      "shop": "Kesko",
+      "name": "Kesko Iso Omena",
+      "address": "Piispansilta 11, 02230 Espoo, Finland",
+      "city": "Espoo",
+      "lat": 60.16157562282366,
+      "lng":  24.738230201661835,
+      "link": "/kesko-iso-omena",
+      "country": "Finland"
+    },{
+      "shop": "Kesko",
+      "name": "Kesko Sello",
+      "address": "Leppävaarankatu 3 9, 02600 Espoo, Finland",
+      "city": "Espoo",
+      "lat": 60.218737451784904,
+      "lng": 24.812938402724704,
+      "link": "/kesko-sello",
+      "country": "Finland"
+    },{
+      "shop": "Kesko",
+      "name": "Kesko Jyväskylä Seppälä",
+      "address": "Vasarakatu 29, 40320 Jyväskylä, Finland",
+      "city": "Jyväskylä",
+      "lat": 62.264216164690545,
+      "lng":   25.774841765579446,
+      "link": "/kesko-jyvaskyla-seppala",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Vantaa Myyrmäki",
+      "address": "Iskoskuja 3, 01600 Vantaa, Finland",
+      "city": "Vantaa",
+      "lat": 60.25989036044403,
+      "lng":   24.852981858984215,
+      "link": "/kesko-vantaa-myyrmaki",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Klaukkala",
+      "address": "Viirintie 9, 01800 Klaukkala, Finland",
+      "city": "Klaukkala",
+      "lat": 60.37778738692195, 
+      "lng":   24.75857769676853,
+      "link": "/kesko-klaukkala",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Hyvinkää",
+      "address": "Hämeenkatu 9, 05800 Hyvinkää, Finland",
+      "city": "Hyvinkää",
+      "lat": 60.63224751791657, 
+      "lng":   24.863725532923745,
+      "link": "/kesko-hyvinkaa",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Tampere Lielahti",
+      "address": "Harjuntausta 7, 33400 Tampere, Finland",
+      "city": "Tampere",
+      "lat": 61.51490715801983, 
+      "lng":  23.666523178018803,
+      "link": "/kesko-tampere-lielahti",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Hertta",
+      "address": "Hiihtäjäntie 2, 00810 Helsinki, Finland",
+      "city": "Helsinki",
+      "lat": 60.19415537375679, 
+      "lng":   25.02900165289176,
+      "link": "/kesko-hertta",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Mustapekka",
+      "address": "Mäkitorpantie 1, 00620 Helsinki, Finland",
+      "city": "Helsinki",
+      "lat": 60.22197488992314, 
+      "lng":  24.948315481730102,
+      "link": "/kesko-mustapekka",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Vihti Nummela",
+      "address": "Tuusankaari 1, 03100 Nummela, Finland",
+      "city": "Nummela",
+      "lat": 60.33260246020135, 
+      "lng":  24.32935995739052,
+      "link": "/kesko-vihti-nummela",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Rovaniemi",
+      "address": "Pulkamontie 1, 96900 Rovaniemi, Finland",
+      "city": "Rovaniemi",
+      "lat": 66.51842872837801, 
+      "lng":   25.75378585526335,
+      "link": "/kesko-rovaniemi",
+      "country": "Finland"
+    },,  {
+      "shop": "Kesko",
+      "name": "Kesko Raisio Center",
+      "address": "Voudinkatu 5, 21200 Raisio, Finland",
+      "city": "Raisio",
+      "lat": 60.49003394973702, 
+      "lng":   22.169962899479465,
+      "link": "/kesko-raisio-center",
+      "country": "Finland"
+    }  {
+      "shop": "Kesko",
+      "name": "Kesko Tarmola",
+      "address": "Asentajantie 1, 06150 Porvoo, Finland",
+      "city": "Porvoo",
+      "lat": 60.39969837462386, 
+      "lng":   25.686691252908215,
+      "link": "/kesko-tarmola",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Tampere Turtola",
+      "address": "Martinpojankatu 4, 33710 Tampere, Finland",
+      "city": "Tampere",
+      "lat": 61.47574499248228, 
+      "lng":   23.839816181830688,
+      "link": "/kesko-tampere-turtola",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Lahti Karisma",
+      "address": "Kauppiaankatu 2, 15160 Lahti, Finland",
+      "city": "Lahti",
+      "lat": 60.98196008425517, 
+      "lng":   25.73822331062659,
+      "link": "/kesko-lahti-karisma",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Oulu Raksila",
+      "address": "Tehtaankatu 5, 90130 Oulu, Finland",
+      "city": "Oulu",
+      "lat": 65.01015474536925,
+      "lng":  25.49212073979285,
+      "link": "/kesko-oulu-raksila",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Mikkeli",
+      "address": "Graanintie 1, 50190 Mikkeli, Finland",
+      "city": "Mikkeli",
+      "lat": 61.68586469707795, 
+      "lng":   27.296522454862835,
+      "link": "/kesko-mikkeli",
+      "country": "Finland"
+    },  {
+      "shop": "Kesko",
+      "name": "Kesko Kuopio Haapaniemi",
+      "address": "Saaristokatu 1, 70620 Kuopio, Finland",
+      "city": "Kuopio",
+      "lat": 62.88126247652746, 
+      "lng":   27.662647997288108,
+      "link": "/kesko-kuopio-haapaniemi",
+      "country": "Finland"
+    }
 ]
