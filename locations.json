@@ -938,7 +938,7 @@
       "lng":   25.75378585526335,
       "link": "/kesko-rovaniemi",
       "country": "Finland"
-    },,  {
+    },  {
       "shop": "Kesko",
       "name": "Kesko Raisio Center",
       "address": "Voudinkatu 5, 21200 Raisio, Finland",
@@ -947,7 +947,7 @@
       "lng":   22.169962899479465,
       "link": "/kesko-raisio-center",
       "country": "Finland"
-    }  {
+    },  {
       "shop": "Kesko",
       "name": "Kesko Tarmola",
       "address": "Asentajantie 1, 06150 Porvoo, Finland",
