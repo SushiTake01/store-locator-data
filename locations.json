@@ -1001,5 +1001,95 @@
       "lng":   27.662647997288108,
       "link": "/kesko-kuopio-haapaniemi",
       "country": "Finland"
+    },  {
+      "shop": "Coop Alleanza 3.0",
+      "name": "Coop Alleanza 3.0 Formigine",
+      "address": "Via S. Giacomo, 40, 41043 Formigine (MO), Italy",
+      "city": "Formigine",
+      "lat": 44.580929116562324, 
+      "lng":   10.847561034450182,
+      "link": "/coop-alleanza-30-formigine",
+      "country": "Italy"
+    },  {
+      "shop": "Coop Alleanza 3.0",
+      "name": "Coop Alleanza 3.0 Centro Nova",
+      "address": "Via Villanova, 29, 40055 Castenaso (BO), Italy",
+      "city": "Castenaso",
+      "lat": 44.490554193805984,
+      "lng":   11.420613215101742,
+      "link": "/coop-alleanza-30-centro-nova",
+      "country": "Italy"
+    },  {
+      "shop": "Coop Alleanza 3.0",
+      "name": "Coop Alleanza 3.0 Ravenna",
+      "address": "Via M. Bussato, 74, 48124 Ravenna (RA), Italy",
+      "city": "Ravenna",
+      "lat": 44.396544762475635,
+      "lng":   12.179132909780959,
+      "link": "/coop-alleanza-30-ravenna",
+      "country": "Italy"
+    },  {
+      "shop": "Coop Alleanza 3.0",
+      "name": "Coop Alleanza 3.0 Grandemilia",
+      "address": "Via Emilia Ovest, 1480, 41123 Modena (MO), Italy",
+      "city": "Modena",
+      "lat": 44.64833913009489,
+      "lng":   10.853850589635618,
+      "link": "/coop-alleanza-30-grandemilia",
+      "country": "Italy"
+    },  {
+      "shop": "Coop Alleanza 3.0",
+      "name": "Coop Alleanza 3.0 Lame",
+      "address": "Via Beverara, 50, 40131 Bologna (BO), Italy",
+      "city": "Bologna",
+      "lat": 44.514330813876086,
+      "lng":   11.33003180921065,
+      "link": "/coop-alleanza-30-lame",
+      "country": "Italy"
+    },  {
+      "shop": "Coop Alleanza 3.0",
+      "name": "Coop Alleanza 3.0 Pesaro",
+      "address": "Galleria dei Fonditori, 1, 61100 Pesaro (PU), Italy",
+      "city": "Pesaro",
+      "lat": 43.90084823887308,
+      "lng":   12.902037679404302,
+      "link": "/coop-alleanza-30-pesaro",
+      "country": "Italy"
+    },  {
+      "shop": "Coop Alleanza 3.0",
+      "name": "Coop Alleanza 3.0 Ferrara",
+      "address": "Via Ada Negri, 7, 44124 Ferrara (FE), Italy",
+      "city": "Ferrara",
+      "lat": 44.81607014343207,
+      "lng":   11.604298139965803,
+      "link": "/coop-alleanza-30-ferrara",
+      "country": "Italy"
+    },  {
+      "shop": "Coop Alleanza 3.0",
+      "name": "Coop Alleanza 3.0 Centroborgo",
+      "address": "Via Marco Emilio Lepido, 184, 40132 Bologna (BO), Italy",
+      "city": "Bologna",
+      "lat": 44.52005254941663,
+      "lng":   11.264999674039824,
+      "link": "/coop-alleanza-30-centroborgo",
+      "country": "Italy"
+    },  {
+      "shop": "Coop Alleanza 3.0",
+      "name": "Coop Alleanza 3.0 Portali",
+      "address": "Viale dello Sport, 50, 41122 Modena (MO), Italy",
+      "city": "Modena",
+      "lat": 44.64452089365667,
+      "lng":   10.956175792211244,
+      "link": "/coop-alleanza-30-portali",
+      "country": "Italy"
+    },  {
+      "shop": "Coop Alleanza 3.0",
+      "name": "Coop Alleanza 3.0 San Ruffillo",
+      "address": "Via Amilcare Ponchielli, 23, 40141 Bologna (BO), Italy",
+      "city": "Bologna",
+      "lat": 44.46477965172873,
+      "lng":   11.374768316806387,
+      "link": "/coop-alleanza-30-san-ruffillo",
+      "country": "Italy"
     }
 ]
