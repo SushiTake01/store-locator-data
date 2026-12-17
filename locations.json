@@ -1091,5 +1091,59 @@
       "lng":   11.374768316806387,
       "link": "/coop-alleanza-30-san-ruffillo",
       "country": "Italy"
+    },  {
+      "shop": "Nova Coop",
+      "name": "Nova Coop Genova",
+      "address": "Via Romairone, 10, 16163 Genova (GE), Italy",
+      "city": "Genova",
+      "lat": 44.47293632292878, 
+      "lng":   8.899906825126617,
+      "link": "/nova-coop-genova",
+      "country": "Italy"
+    },  {
+      "shop": "Nova Coop",
+      "name": "Nova Coop La Spezia",
+      "address": "Via Fontevivo, 17, 19125 La Spezia (SP), Italy",
+      "city": "La Spezia",
+      "lat": 44.11863657390247, 
+      "lng":   9.83241331602096,
+      "link": "/nova-coop-la-spezia",
+      "country": "Italy"
+    },  {
+      "shop": "Nova Coop",
+      "name": "Nova Coop Savona",
+      "address": "Corso Agostino Ricci, 203/r, 17100 Savona (SV), Italy",
+      "city": "Savona",
+      "lat": 44.31275841508107, 
+      "lng":   8.47161084418207,
+      "link": "/nova-coop-savona",
+      "country": "Italy"
+    },  {
+      "shop": "Nova Coop",
+      "name": "Nova Coop Albenga",
+      "address": "Regione Bagnoli, 37, 17031 Albenga (SV), Italy",
+      "city": "Albenga",
+      "lat": 44.054436322273645, 
+      "lng":   8.196299798293483,
+      "link": "/nova-coop-albenga",
+      "country": "Italy"
+    },  {
+      "shop": "Nova Coop",
+      "name": "Nova Coop Torino Le Fornaci",
+      "address": "Str. Torino, 34/36, 10092 Beinasco (TO), Italy",
+      "city": "Beinasco",
+      "lat": 45.024538623017285, 
+      "lng":   7.5926827032033275,
+      "link": "/nova-coop-torino-le-fornaci",
+      "country": "Italy"
+    },  {
+      "shop": "Nova Coop",
+      "name": "Nova Coop I Leudi",
+      "address": "Via Mulinetti, 5, 16042 Carasco (GE), Italy",
+      "city": "Carasco",
+      "lat": 44.348676905439795,
+      "lng":   9.34928338937708,
+      "link": "/nova-coop-i-leudi",
+      "country": "Italy"
     }
 ]
