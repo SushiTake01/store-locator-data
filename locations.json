@@ -1145,5 +1145,86 @@
       "lng":   9.34928338937708,
       "link": "/nova-coop-i-leudi",
       "country": "Italy"
+    },  {
+      "shop": "Unicoop Etruria",
+      "name": "Unicoop Etruria Collestrada",
+      "address": "Via della Valtiera, 181, 06135 Collestrada (PG), Italy",
+      "city": "Collestrada",
+      "lat": 43.08887274617272,
+      "lng":   12.469973594203948,
+      "link": "/unicoop-etruria-collestrada",
+      "country": "Italy"
+    } },  {
+      "shop": "Unicoop Etruria",
+      "name": "Unicoop Etruria Avezzano",
+      "address": "Via Tiburtina Valeria, 67051 Avezzano (AQ), Italy",
+      "city": "Avezzano",
+      "lat": 42.05247316505767,
+      "lng":    13.399719317200555,
+      "link": "/unicoop-etruria-avezzano",
+      "country": "Italy"
+    } },  {
+      "shop": "Unicoop Etruria",
+      "name": "Unicoop Etruria Euroma",
+      "address": "Viale dell'Oceano Pacifico, 83, 00144 Roma (RM), Italy",
+      "city": "Roma",
+      "lat": 41.81675781858785, 
+      "lng":   12.459141240106941,
+      "link": "/unicoop-etruria-euroma",
+      "country": "Italy"
+    } },  {
+      "shop": "Unicoop Etruria",
+      "name": "Unicoop Etruria Terni",
+      "address": "Via Antonio Gramsci, 27, 05100 Terni (TR), Italy",
+      "city": "Terni",
+      "lat": 42.55904382658895,
+      "lng":   12.6544479,
+      "link": "/unicoop-etruria-terni",
+      "country": "Italy"
+    } },  {
+      "shop": "Unicoop Etruria",
+      "name": "Unicoop Etruria Corallo Livorno",
+      "address": "Via Gino Graziani, 6, 57121 Livorno (LI), Italy",
+      "city": "Livorno",
+      "lat": 43.551255616803786, 
+      "lng":   10.340233883466917,
+      "link": "/unicoop-etruria-corallo-livorno",
+      "country": "Italy"
+    } },  {
+      "shop": "Unicoop Etruria",
+      "name": "Unicoop Etruria Maremà",
+      "address": "Via Ecuador snc, 58100 Grosseto (GR), Italy",
+      "city": "Grosseto",
+      "lat": 42.78846446175066,
+      "lng":   11.113415483143832,
+      "link": "/unicoop-etruria-marema",
+      "country": "Italy"
+    } },  {
+      "shop": "Unicoop Etruria",
+      "name": "Unicoop Etruria Bastia Umbra",
+      "address": "Piazza Luigi Pirandello, 06083 Bastia Umbra (PG), Italy",
+      "city": "Bastia Umbra",
+      "lat": 43.063520818817594,
+      "lng":   12.547020970289363,
+      "link": "/unicoop-etruria-bastia-umbra",
+      "country": "Italy"
+    } },  {
+      "shop": "Unicoop Etruria",
+      "name": "Unicoop Etruria Orvieto",
+      "address": "Via Angelo Costanzi, 05018 Orvieto (TR), Italy",
+      "city": "Orvieto",
+      "lat": 42.71881105448264,
+      "lng":   12.140762441399353,
+      "link": "/unicoop-etruria-orvieto",
+      "country": "Italy"
+    } },  {
+      "shop": "Unicoop Etruria",
+      "name": "Unicoop Etruria Foligno",
+      "address": "Località Madonna Della, 06034 Fiamenga (PG), Italy",
+      "city": "Fiamenga",
+      "lat": 42.96217856649148,
+      "lng":   12.689001732950024,
+      "link": "/unicoop-etruria-foligno",
+      "country": "Italy"
     }
 ]
