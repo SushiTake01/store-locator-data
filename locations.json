@@ -1154,7 +1154,7 @@
       "lng":   12.469973594203948,
       "link": "/unicoop-etruria-collestrada",
       "country": "Italy"
-     },  {
+    },  {
       "shop": "Unicoop Etruria",
       "name": "Unicoop Etruria Avezzano",
       "address": "Via Tiburtina Valeria, 67051 Avezzano (AQ), Italy",
@@ -1163,7 +1163,7 @@
       "lng":    13.399719317200555,
       "link": "/unicoop-etruria-avezzano",
       "country": "Italy"
-     },  {
+    },  {
       "shop": "Unicoop Etruria",
       "name": "Unicoop Etruria Euroma",
       "address": "Viale dell'Oceano Pacifico, 83, 00144 Roma (RM), Italy",
@@ -1172,7 +1172,7 @@
       "lng":   12.459141240106941,
       "link": "/unicoop-etruria-euroma",
       "country": "Italy"
-     },  {
+    },  {
       "shop": "Unicoop Etruria",
       "name": "Unicoop Etruria Terni",
       "address": "Via Antonio Gramsci, 27, 05100 Terni (TR), Italy",
@@ -1181,7 +1181,7 @@
       "lng":   12.6544479,
       "link": "/unicoop-etruria-terni",
       "country": "Italy"
-     },  {
+    },  {
       "shop": "Unicoop Etruria",
       "name": "Unicoop Etruria Corallo Livorno",
       "address": "Via Gino Graziani, 6, 57121 Livorno (LI), Italy",
@@ -1189,8 +1189,7 @@
       "lat": 43.551255616803786, 
       "lng":   10.340233883466917,
       "link": "/unicoop-etruria-corallo-livorno",
-      "country": "Italy"
-    },  {
+      "country": "Italy"},{
       "shop": "Unicoop Etruria",
       "name": "Unicoop Etruria Maremà",
       "address": "Via Ecuador snc, 58100 Grosseto (GR), Italy",
@@ -1199,7 +1198,7 @@
       "lng":   11.113415483143832,
       "link": "/unicoop-etruria-marema",
       "country": "Italy"
-     },  {
+    },  {
       "shop": "Unicoop Etruria",
       "name": "Unicoop Etruria Bastia Umbra",
       "address": "Piazza Luigi Pirandello, 06083 Bastia Umbra (PG), Italy",
@@ -1208,7 +1207,7 @@
       "lng":   12.547020970289363,
       "link": "/unicoop-etruria-bastia-umbra",
       "country": "Italy"
-     },  {
+    },  {
       "shop": "Unicoop Etruria",
       "name": "Unicoop Etruria Orvieto",
       "address": "Via Angelo Costanzi, 05018 Orvieto (TR), Italy",
@@ -1217,7 +1216,7 @@
       "lng":   12.140762441399353,
       "link": "/unicoop-etruria-orvieto",
       "country": "Italy"
-     },  {
+    },  {
       "shop": "Unicoop Etruria",
       "name": "Unicoop Etruria Foligno",
       "address": "Località Madonna Della, 06034 Fiamenga (PG), Italy",
